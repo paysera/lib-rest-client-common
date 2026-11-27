@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## 2.9.1
+### Fixed
+- PHP 8.4 and PHP 8.5 deprecation notices: implicitly nullable parameters are now explicitly nullable
+
 ## 2.9.0
 ### Changed
 - JSON is encoded and decoded with PHP's `json_encode`/`json_decode` and `JSON_THROW_ON_ERROR` instead of Guzzle's deprecated `GuzzleHttp\json_encode`/`GuzzleHttp\json_decode`; errors are still thrown as `GuzzleHttp\Exception\InvalidArgumentException`
