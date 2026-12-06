@@ -7,7 +7,8 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## 2.9.1
 ### Fixed
 - PHP 8.4 and PHP 8.5 deprecation notices: the `$entity` parameter of `ApiClient::createRequest()`, the `$parameters` parameter of `ApiClient::createRequestWithParameters()` and the `$previous` parameter of `RequestException::__construct()` are now explicitly nullable
-- `fig/http-message-util` floor raised to `^1.1`: version 1.0.0 lacks `Fig\Http\Message\StatusCodeInterface`, which the library uses, so installs with the lowest dependencies failed on PHP 7.4
+- `fig/http-message-util` floor raised to `^1.1`: version 1.0.0 lacks `Fig\Http\Message\StatusCodeInterface`, which the library uses, so installs that resolved 1.0.0 failed with a missing class
+- `guzzlehttp/guzzle` floor raised to `^6.4 | ^7.0`: since 2.9.0 the library throws `GuzzleHttp\Exception\InvalidArgumentException`, which first ships in guzzle 6.4.0, so with guzzle 6.0 to 6.3 a JSON encode or decode error ended in a missing-class error instead of that exception
 
 ## 2.9.0
 ### Changed
