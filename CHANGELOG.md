@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## 2.9.1
 ### Fixed
 - PHP 8.4 and PHP 8.5 deprecation notices: the `$entity` parameter of `ApiClient::createRequest()`, the `$parameters` parameter of `ApiClient::createRequestWithParameters()` and the `$previous` parameter of `RequestException::__construct()` are now explicitly nullable
+- `fig/http-message-util` floor raised to `^1.1`: version 1.0.0 lacks `Fig\Http\Message\StatusCodeInterface`, which the library uses, so installs with the lowest dependencies failed on PHP 7.4
 
 ## 2.9.0
 ### Changed
