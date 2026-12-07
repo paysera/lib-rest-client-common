@@ -1,4 +1,4 @@
-## lib-rest-client-common ![](https://travis-ci.org/paysera/lib-rest-client-common.svg?branch=master)
+## lib-rest-client-common [![Run tests](https://github.com/paysera/lib-rest-client-common/actions/workflows/run-tests.yml/badge.svg)](https://github.com/paysera/lib-rest-client-common/actions/workflows/run-tests.yml)
 
 Generic library for RESTful API clients
 
